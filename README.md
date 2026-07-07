@@ -1,6 +1,6 @@
-# Odpočet 10 minut
+# Odpočet 20 minut
 
-Jednoduchá webová aplikace, která po otevření začne odpočítávat čas od 10 minut do nuly.
+Jednoduchá webová aplikace, která po otevření začne odpočítávat čas od 20 minut do nuly.
 
 ## Spuštění
 
